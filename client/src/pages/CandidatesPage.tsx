@@ -14,6 +14,8 @@ import { insertCandidateSchema } from "@shared/schema";
 import { z } from "zod";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { Textarea } from "@/components/ui/textarea";
+import { useAuth } from "@/hooks/use-auth";
+import { X } from "lucide-react";
 
 export default function CandidatesPage() {
   const { data: candidates, isLoading } = useCandidates();

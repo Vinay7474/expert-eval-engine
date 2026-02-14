@@ -3,7 +3,7 @@ import { Layout } from "@/components/Layout";
 import { useRoleBlueprints, useCreateRoleBlueprint } from "@/hooks/use-role-blueprints";
 import { Button } from "@/components/ui/button";
 import { EmptyState } from "@/components/EmptyState";
-import { Plus, FileText, Search, Sliders } from "lucide-react";
+import { Plus, FileText, Search, Sliders, X } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
@@ -15,6 +15,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { Switch } from "@/components/ui/switch";
 import { Slider } from "@/components/ui/slider";
 import { Separator } from "@/components/ui/separator";
+import { useAuth } from "@/hooks/use-auth";
 
 // Extend schema to validate signals properly
 const formSchema = insertRoleBlueprintSchema.extend({

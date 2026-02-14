@@ -4,6 +4,7 @@ import { useCandidates } from "@/hooks/use-candidates";
 import { useRoleBlueprints } from "@/hooks/use-role-blueprints";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { FileText, Users, CheckCircle, Clock } from "lucide-react";
+import { useAuth as useAuthHook } from "@/hooks/use-auth";
 
 export default function Dashboard() {
   const { user } = useAuth();
